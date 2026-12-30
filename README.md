@@ -46,7 +46,7 @@ Data
 
 Historical daily prices are automatically downloaded using yfinance for:
 30 DJIA constituent stocks
-The DJIA index (^DJI) for the period 2015–2025.
+The DJIA index (DJI) for the period 2015–2025.
 
 Results Summary
 
